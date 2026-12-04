@@ -37,8 +37,8 @@ Relay is slated to be offered as-is, with no guarantees. It's a springboard for 
 - 🪟 Stained glass, antique glass with futuristic views (mostly starship themed)
 - 🎨 Color: G7 Expert since 2011, helping print shops get color they can trust
 
-<img width="2560" height="1440" alt="Rumble_StarCitizen" src="https://github.com/user-attachments/assets/72c3b855-5493-4b9c-91b3-adb9ae1d13a0" />
+<img width="49%" alt="Star Citizen streaming HUD" src="https://github.com/user-attachments/assets/72c3b855-5493-4b9c-91b3-adb9ae1d13a0" /> <img width="49%" alt="Eurorack modular setup" src="https://github.com/user-attachments/assets/59b15243-fb44-459e-a2af-c38728dccfa5" />
 
-<img width="2001" height="1126" alt="Modular1" src="https://github.com/user-attachments/assets/59b15243-fb44-459e-a2af-c38728dccfa5" />
+<img width="400" alt="Stained glass" src="https://github.com/user-attachments/assets/043ee154-1a23-4473-b59b-64f0f10dbd67" />
+<img width="400" alt="Starship_LG_Panel" src="https://github.com/user-attachments/assets/6834bf55-6f73-43c4-9aa3-a04fcf3c85ca" />
 
-<img width="3024" height="4032" alt="IMG_5486" src="https://github.com/user-attachments/assets/043ee154-1a23-4473-b59b-64f0f10dbd67" />
