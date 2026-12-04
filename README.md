@@ -7,7 +7,7 @@ Maker with big ideas and no coding background. I build software by collaborating
 - X: [@ConduitOne](https://x.com/ConduitOne)
 - YouTube: [MoXoM](https://www.youtube.com/@moxom3854)
 - Rumble: [MoXoM](https://rumble.com/user/MoXoM)
-- SoundCloud: [ConduitOne](PASTE-YOUR-SOUNDCLOUD-LINK)
+- SoundCloud: [Taking Back Clouds](https://soundcloud.com/takingbackclouds)
 
 
 ## What I'm building
@@ -16,11 +16,9 @@ Maker with big ideas and no coding background. I build software by collaborating
 
 - **Brain** is the crew's home base, where Grok Bots and Grok Build Agents get seated, set up, and connected.
 - **THECONDUIT** is the workbench glass, for people who think in maps, not lists.
-- **Widgets** for solo human and Grok+human collaborative workbench widgets for use in daily operations, but also examples to reverse engineer and customize Relay to user specific needs without breaking the ship.
+- **Widgets** are workbench tools for solo and Grok + Human work in daily operations. They're also examples users can reverse engineer and customize to their own needs without breaking the ship.
 - **Independent software** gets built with the crew too, outside the workbench. The Relay website and Conduit Studio, my stained glass design software, are the first examples.
-- **Process Control** is what we have built into Relay to bind both the human and Agent's hands and go is only given after both sides of the bargain are met.
-
-Conduit Studio is where my software journey started. Building it showed me I needed a better way to work with Grok, and Relay grew out of that need. Conduit Studio will be finished with Relay's help once Relay is ready.
+- **Process Control** is built into Relay to bind both the human's and the agents' hands. GO is given only after both sides of the bargain are met.
 
 Relay is slated to be offered as-is, with no guarantees. It's a springboard for makers like me.
 <img width="2560" height="1440" alt="Relay_Overview" src="https://github.com/user-attachments/assets/48b38cc3-5c08-4f6a-8371-513ddb8cf494" />
